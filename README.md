@@ -2,7 +2,7 @@
 
 Developed by Doddy Prayogo
 
-Python code of SOS-II, the revised symbiotic organisms search, and of the original SOS (Cheng and Prayogo, 2014). SOS-II is described in the paper *Symbiotic organisms search revisited: center bias, a revised algorithm, and its performance on structural design problems* (Doddy Prayogo and Min-Yuan Cheng).
+Python code of SOS-II, the revised symbiotic organisms search, and of the original SOS (Cheng and Prayogo, 2014). SOS-II is described in the paper *Symbiotic organisms search revisited: center bias, SOS-II, and its performance on structural design problems* (Doddy Prayogo and Min-Yuan Cheng).
 
 SOS-II keeps the three phases of SOS and has no algorithm-specific parameter. Mutualism uses a benefit factor of 1, commensalism uses one random number in [-1, 1] for all dimensions, and the third phase runs succession with a probability equal to the used fraction of the budget, otherwise parasitism within the range of the ecosystem.
 
@@ -47,7 +47,7 @@ python examples/example_truss25.py
 
 If you use SOS-II, please cite:
 
-Prayogo D, Cheng MY. Symbiotic organisms search revisited: center bias, a revised algorithm, and its performance on structural design problems. Manuscript submitted for publication; 2026.
+Prayogo D, Cheng MY. Symbiotic organisms search revisited: center bias, SOS-II, and its performance on structural design problems. Manuscript submitted for publication; 2026.
 
 If you use the original SOS, please also cite:
 
