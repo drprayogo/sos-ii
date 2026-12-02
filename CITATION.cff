@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use SOS-II, please cite the paper below."
+title: "SOS-II: symbiotic organisms search, revised version"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Prayogo
+    given-names: Doddy
+    affiliation: "Petra Christian University"
+  - family-names: Cheng
+    given-names: Min-Yuan
+    affiliation: "National Taiwan University of Science and Technology"
+preferred-citation:
+  type: article
+  title: "Symbiotic organisms search revisited: center bias, a revised algorithm, and its performance on structural design problems"
+  authors:
+    - family-names: Prayogo
+      given-names: Doddy
+    - family-names: Cheng
+      given-names: Min-Yuan
+  year: 2026
+  status: submitted
+references:
+  - type: article
+    title: "Symbiotic organisms search: a new metaheuristic optimization algorithm"
+    authors:
+      - family-names: Cheng
+        given-names: Min-Yuan
+      - family-names: Prayogo
+        given-names: Doddy
+    journal: "Computers & Structures"
+    volume: 139
+    start: 98
+    end: 112
+    year: 2014
+    doi: "10.1016/j.compstruc.2014.03.007"
