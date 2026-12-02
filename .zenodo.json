@@ -1,0 +1,10 @@
+{
+  "title": "SOS-II: symbiotic organisms search, revised version",
+  "upload_type": "software",
+  "description": "Python code of SOS-II, the revised symbiotic organisms search, and of the original SOS (Cheng and Prayogo, 2014), with examples on a shifted test function, a constrained design problem, and a 25-bar space truss.",
+  "creators": [
+    {"name": "Prayogo, Doddy", "affiliation": "Petra Christian University"}
+  ],
+  "license": "MIT",
+  "keywords": ["symbiotic organisms search", "SOS-II", "metaheuristic", "structural optimization", "truss"]
+}
