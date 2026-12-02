@@ -7,12 +7,9 @@ authors:
   - family-names: Prayogo
     given-names: Doddy
     affiliation: "Petra Christian University"
-  - family-names: Cheng
-    given-names: Min-Yuan
-    affiliation: "National Taiwan University of Science and Technology"
 preferred-citation:
   type: article
-  title: "Symbiotic organisms search revisited: center bias, a revised algorithm, and its performance on structural design problems"
+  title: "Symbiotic organisms search revisited: center bias, SOS-II, and its performance on structural design problems"
   authors:
     - family-names: Prayogo
       given-names: Doddy
